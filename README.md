@@ -6,7 +6,22 @@ A self-hosted quantitative research, signal-delivery and trade-automation platfo
 
 > **About this repository.** This is an architecture and design overview. The implementation is private: no strategy logic, signal rules, model parameters, performance figures or credentials are published here. The purpose is to document how the system is built, how changes are decided, and why.
 >
-> *Last updated: 8 December 2026.*
+> *Last updated: 11 December 2026.*
+
+## Available to rent or acquire
+
+TradingVerse is open to partners for the first time. It has never been marketed, so the product is complete and the growth is still ahead.
+
+| Option | For | Price |
+|---|---|---|
+| Signals feed (white-label) | Discord and Telegram communities | $990 / month |
+| Full system (white-label) | Brokers, prop firms, bot platforms | $2,490 / month + $4,900 setup |
+| Revenue share | Communities that prefer no fixed fee | 40% of member revenue |
+| Full acquisition | Code, data, brand, community, 60-day handover | $390,000 (via Escrow.com) |
+
+**Backtest totals:** 10 years of real 1-minute gold prices (2016–2026, broker bid/ask), 11,588 trades, every live strategy profitable in both halves (2016–21 and 2022–26). Breakout and trend strategies: +970R in 2022–26 and +527R in the last 12 months after spread (R = one unit of risk). Backtests do not guarantee future results.
+
+Rent: [whop.com/tradingverse-ddec](https://whop.com/tradingverse-ddec/) · Acquire: [waitlist](https://whop.com/tradingverse-ddec/buy-tradingverse-outright-full-system-acquisition/) · Live demo: message on [LinkedIn](https://www.linkedin.com/in/malik-sikandar-400baa144).
 
 ---
 
